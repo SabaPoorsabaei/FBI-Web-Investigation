@@ -1,89 +1,751 @@
+
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d17">
+
+  <meta name="description" content="سامانه ارزیابی مهارت‌های توسعه وب - مرکز عملیات سایبری">
   <title>FBI | مرکز عملیات سایبری</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-<div class="scanlines"></div><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+
+<div class="scanlines"></div>
+<div class="ambient ambient-a"></div>
+<div class="ambient ambient-b"></div>
+
 <header class="topbar">
+
   <a class="brand" href="#" aria-label="FBI Cyber Operations">
-    <div class="brand-seal"><span>FBI</span><i>✦</i></div>
-    <div><strong>FEDERAL BUREAU</strong><small>CYBER OPERATIONS DIVISION</small></div>
+    <div class="brand-seal">
+      <span>FBI</span>
+      <i>✦</i>
+    </div>
+
+    <div>
+      <strong>FEDERAL BUREAU</strong>
+      <small>CYBER OPERATIONS DIVISION</small>
+    </div>
   </a>
-  <div class="topbar-center"><span class="live-dot"></span><span>شبکه امن عملیاتی</span><b>ENCRYPTED CONNECTION</b></div>
-  <div class="topbar-right"><span class="classified">TOP SECRET</span><span class="clock" id="clock">--:--:--</span></div>
+
+  <div class="topbar-center">
+    <span class="live-dot"></span>
+    <span>شبکه امن عملیاتی</span>
+    <b>ENCRYPTED CONNECTION</b>
+  </div>
+
+  <div class="topbar-right">
+    <span class="classified">TOP SECRET</span>
+    <span class="clock" id="clock">--:--:--</span>
+  </div>
+
 </header>
+
 <main id="app">
+
+  <!-- LOGIN -->
+
   <section id="loginView" class="login-layout">
+
     <div class="login-copy">
-      <div class="eyebrow"><span class="eyebrow-line"></span> SECURE ACCESS PORTAL / 07</div>
-      <h1>ورود به <em>مرکز عملیات</em><br>سایبری</h1>
-      <p class="lead">دسترسی به این سامانه صرفاً برای مأموران مجاز امکان‌پذیر است. هویت خود را تأیید کنید تا پرونده عملیاتی شما بارگذاری شود.</p>
-      <div class="briefing-card">
-        <div class="briefing-head"><span>BRIEFING // 001</span><span class="status-pill">CLASSIFIED</span></div>
-        <div class="briefing-title">پروتکل ارزیابی مهارت‌های توسعه وب</div>
-        <p>یک مأموریت چندمرحله‌ای برای سنجش دانش HTML و CSS، دقت عملیاتی و توانایی حل مسئله.</p>
-        <div class="briefing-foot"><span>سطح دسترسی: محدود</span><span>مدت آزمون: ۹۰ دقیقه</span></div>
+
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        SECURE ACCESS PORTAL / 07
       </div>
-      <div class="security-note"><span class="shield">⬡</span><span>تمام فعالیت‌ها ثبت و پایش می‌شوند. هرگونه تلاش برای دسترسی غیرمجاز گزارش خواهد شد.</span></div>
+
+      <h1>
+        ورود به <em>مرکز عملیات</em><br>
+        سایبری
+      </h1>
+
+      <p class="lead">
+        دسترسی به این سامانه صرفاً برای مأموران مجاز امکان‌پذیر است.
+        هویت خود را تأیید کنید تا پرونده عملیاتی شما بارگذاری شود.
+      </p>
+
+      <div class="briefing-card">
+
+        <div class="briefing-head">
+          <span>BRIEFING // 001</span>
+          <span class="status-pill">CLASSIFIED</span>
+        </div>
+
+        <div class="briefing-title">
+          پروتکل ارزیابی مهارت‌های توسعه وب
+        </div>
+
+        <p>
+          یک مأموریت چندمرحله‌ای برای سنجش دانش HTML و CSS،
+          دقت عملیاتی و توانایی حل مسئله.
+        </p>
+
+        <div class="briefing-foot">
+          <span>سطح دسترسی: محدود</span>
+          <span>مدت آزمون: ۹۰ دقیقه</span>
+        </div>
+
+      </div>
+
+      <div class="security-note">
+        <span class="shield">⬡</span>
+        <span>
+          تمام فعالیت‌ها ثبت و پایش می‌شوند.
+          هرگونه تلاش برای دسترسی غیرمجاز گزارش خواهد شد.
+        </span>
+      </div>
+
     </div>
+
     <div class="login-panel panel">
-      <div class="panel-top"><span class="micro-label">IDENTITY VERIFICATION</span><span class="corner-mark">01 / 03</span></div>
+
+      <div class="panel-top">
+        <span class="micro-label">IDENTITY VERIFICATION</span>
+        <span class="corner-mark">01 / 03</span>
+      </div>
+
       <div class="panel-icon">⌑</div>
-      <h2>احراز هویت مأمور</h2><p class="muted">شناسه اختصاصی صادرشده توسط فرماندهی را وارد کنید.</p>
+
+      <h2>احراز هویت مأمور</h2>
+
+      <p class="muted">
+        شناسه اختصاصی صادرشده توسط فرماندهی را وارد کنید.
+      </p>
+
       <form id="loginForm">
-        <label for="agentCode">کد دسترسی مأمور <span>AGENT ACCESS CODE</span></label>
-        <div class="input-wrap"><span class="input-icon">⌁</span><input id="agentCode" autocomplete="off" placeholder="مثلاً FBI-7K29Q" required><span class="input-state">SECURE</span></div>
-        <button class="btn btn-primary" type="submit"><span>تأیید هویت و ورود</span><b>←</b></button>
+
+        <label for="agentCode">
+          کد دسترسی مأمور
+          <span>AGENT ACCESS CODE</span>
+        </label>
+
+        <div class="input-wrap">
+          <span class="input-icon">⌁</span>
+
+          <input
+            id="agentCode"
+            autocomplete="off"
+            placeholder="مثلاً FBI-7K29Q"
+            required
+          >
+
+          <span class="input-state">SECURE</span>
+        </div>
+
+        <button class="btn btn-primary" type="submit">
+          <span>تأیید هویت و ورود</span>
+          <b>←</b>
+        </button>
+
       </form>
-      <div class="panel-divider"><span>یا</span></div>
-      <button class="btn btn-ghost" id="adminAccess">ورود به مرکز فرماندهی <span>⌘</span></button>
-      <div class="panel-bottom"><span>SECURE SESSION</span><span class="green-text">● SYSTEM ONLINE</span></div>
+
+      <div class="panel-divider">
+        <span>یا</span>
+      </div>
+
+      <button class="btn btn-ghost" id="adminAccess">
+        ورود به مرکز فرماندهی
+        <span>⌘</span>
+      </button>
+
+      <div class="panel-bottom">
+        <span>SECURE SESSION</span>
+        <span class="green-text">● SYSTEM ONLINE</span>
+      </div>
+
     </div>
+
   </section>
+
+
+  <!-- AGENT DASHBOARD -->
 
   <section id="agentView" class="hidden">
-    <div class="page-heading"><div><div class="eyebrow">AGENT TERMINAL / ACTIVE PROFILE</div><h1>خوش آمدید، <em id="agentName">مأمور</em></h1><p class="muted">وضعیت پرونده و دستورالعمل مأموریت خود را بررسی کنید.</p></div><button class="btn btn-ghost btn-small" id="logoutAgent">خروج امن ↗</button></div>
+
+    <div class="page-heading">
+
+      <div>
+        <div class="eyebrow">AGENT TERMINAL / ACTIVE PROFILE</div>
+
+        <h1>
+          خوش آمدید،
+          <em id="agentName">مأمور</em>
+        </h1>
+
+        <p class="muted">
+          وضعیت پرونده و دستورالعمل مأموریت خود را بررسی کنید.
+        </p>
+      </div>
+
+      <button class="btn btn-ghost btn-small" id="logoutAgent">
+        خروج امن ↗
+      </button>
+
+    </div>
+
     <div class="stats-grid">
-      <div class="stat-card"><span class="stat-label">شناسه مأمور</span><strong id="agentId">—</strong><small>AGENT IDENTIFIER</small></div>
-      <div class="stat-card"><span class="stat-label">وضعیت عملیات</span><strong id="agentStatus" class="status-wait">در انتظار</strong><small>MISSION STATUS</small></div>
-      <div class="stat-card"><span class="stat-label">زمان مجاز</span><strong>۰۲:۰۰:۰۰</strong><small>TIME ALLOCATION</small></div>
-      <div class="stat-card"><span class="stat-label">سطح محرمانگی</span><strong class="red-text">محدود</strong><small>CONFIDENTIAL</small></div>
+
+      <div class="stat-card">
+        <span class="stat-label">شناسه مأمور</span>
+        <strong id="agentId">—</strong>
+        <small>AGENT IDENTIFIER</small>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-label">وضعیت عملیات</span>
+        <strong id="agentStatus" class="status-wait">در انتظار</strong>
+        <small>MISSION STATUS</small>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-label">زمان مجاز</span>
+        <strong>۰۱:۳۰:۰۰</strong>
+        <small>TIME ALLOCATION</small>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-label">سطح محرمانگی</span>
+        <strong class="red-text">محدود</strong>
+        <small>CONFIDENTIAL</small>
+      </div>
+
     </div>
+
     <div class="dashboard-grid">
-      <div class="panel mission-panel"><div class="section-kicker">MISSION DOSSIER <span>FILE NO. 24-HTML-09</span></div><div class="mission-title"><span class="mission-icon">⌬</span><div><h2>ارزیابی تخصصی توسعه وب</h2><p class="muted">HTML / CSS — FIELD QUALIFICATION</p></div></div><p>در این مأموریت باید دانش فنی و مهارت عملی خود را در طراحی و ساخت رابط‌های وب نشان دهید. با دقت عمل کنید؛ پاسخ‌های شما پس از پایان عملیات ارزیابی خواهند شد.</p><div class="mission-facts"><div><b>۳۰</b><span>پرسش چهارگزینه‌ای</span></div><div><b>۱۰</b><span>چالش عملی</span></div><div><b>۴۱۰</b><span>دقیقه</span></div></div><button class="btn btn-primary" id="startMission" disabled><span>شروع مأموریت</span><b>←</b></button><p class="hint" id="missionHint">شروع مأموریت پس از اعلام فرماندهی فعال می‌شود.</p></div>
-      <div class="panel checklist"><div class="section-kicker">PRE-FLIGHT CHECK <span>۰۳ ITEMS</span></div><h3>چک‌لیست پیش از اعزام</h3><div class="check-row"><i>✓</i><div><b>احراز هویت</b><small>هویت مأمور تأیید شده است</small></div><span class="ok">تأیید</span></div><div class="check-row"><i>✓</i><div><b>اتصال امن</b><small>ارتباط با مرکز فرماندهی برقرار است</small></div><span class="ok">تأیید</span></div><div class="check-row"><i class="pending">!</i><div><b>مجوز شروع</b><small>در انتظار دستور فرماندهی</small></div><span class="wait">انتظار</span></div><div class="classified-stamp">RESTRICTED<br><small>AUTHORIZED PERSONNEL ONLY</small></div></div>
+
+      <div class="panel mission-panel">
+
+        <div class="section-kicker">
+          MISSION DOSSIER
+          <span>FILE NO. 24-HTML-09</span>
+        </div>
+
+        <div class="mission-title">
+
+          <span class="mission-icon">⌬</span>
+
+          <div>
+            <h2>ارزیابی تخصصی توسعه وب</h2>
+            <p class="muted">HTML / CSS — FIELD QUALIFICATION</p>
+          </div>
+
+        </div>
+
+        <p>
+          در این مأموریت باید دانش فنی و مهارت عملی خود را
+          در طراحی و ساخت رابط‌های وب نشان دهید.
+          با دقت عمل کنید؛ پاسخ‌های شما پس از پایان عملیات ارزیابی خواهند شد.
+        </p>
+
+        <div class="mission-facts">
+
+          <div>
+            <b>۳۰</b>
+            <span>پرسش چهارگزینه‌ای</span>
+          </div>
+
+          <div>
+            <b>۱۰</b>
+            <span>چالش عملی</span>
+          </div>
+
+          <div>
+            <b>۹۰</b>
+            <span>دقیقه</span>
+          </div>
+
+        </div>
+
+        <button class="btn btn-primary" id="startMission" disabled>
+          <span>شروع مأموریت</span>
+          <b>←</b>
+        </button>
+
+        <p class="hint" id="missionHint">
+          شروع مأموریت پس از اعلام فرماندهی فعال می‌شود.
+        </p>
+
+      </div>
+
+      <div class="panel checklist">
+
+        <div class="section-kicker">
+          PRE-FLIGHT CHECK
+          <span>03 ITEMS</span>
+        </div>
+
+        <h3>چک‌لیست پیش از اعزام</h3>
+
+        <div class="check-row">
+          <i>✓</i>
+
+          <div>
+            <b>احراز هویت</b>
+            <small>هویت مأمور تأیید شده است</small>
+          </div>
+
+          <span class="ok">تأیید</span>
+        </div>
+
+        <div class="check-row">
+          <i>✓</i>
+
+          <div>
+            <b>اتصال امن</b>
+            <small>ارتباط با مرکز فرماندهی برقرار است</small>
+          </div>
+
+          <span class="ok">تأیید</span>
+        </div>
+
+        <div class="check-row">
+          <i class="pending">!</i>
+
+          <div>
+            <b>مجوز شروع</b>
+            <small>در انتظار دستور فرماندهی</small>
+          </div>
+
+          <span class="wait">انتظار</span>
+        </div>
+
+        <div class="classified-stamp">
+          RESTRICTED
+          <br>
+          <small>AUTHORIZED PERSONNEL ONLY</small>
+        </div>
+
+      </div>
+
     </div>
+
   </section>
+
+
+  <!-- EXAM -->
 
   <section id="examView" class="hidden">
-    <div class="exam-top"><div><div class="eyebrow">LIVE OPERATION / FIELD TEST</div><h1>مأموریت <em>ارزیابی</em></h1></div><div class="timer-box"><small>زمان باقی‌مانده</small><strong id="timer">۰۲:۰۰:۰۰</strong></div></div>
-    <div class="progress-shell"><div class="progress-meta"><span id="progressLabel">بخش ۱ از ۴۰</span><span id="progressPercent">۰٪ تکمیل</span></div><div class="progress-track"><i id="progressBar"></i></div></div>
-    <div class="exam-layout"><aside class="question-nav panel"><div class="section-kicker">MISSION INDEX</div><div id="questionDots" class="question-dots"></div><div class="nav-legend"><span><i class="dot-current"></i> جاری</span><span><i class="dot-done"></i> پاسخ‌داده</span><span><i class="dot-empty"></i> باقی‌مانده</span></div><div class="nav-warning">⚠ پاسخ‌ها پس از ثبت نهایی قابل تغییر نیستند.</div></aside>
-      <div class="panel question-panel"><div class="question-meta"><span id="questionType" class="type-chip">KNOWLEDGE CHECK</span><span id="questionNumber">QUESTION 01 / 40</span></div><h2 id="questionText">در حال بارگذاری...</h2><div id="questionBody"></div><div class="question-actions"><button class="btn btn-ghost" id="prevQuestion">قبلی</button><button class="btn btn-primary" id="nextQuestion">سؤال بعدی <b>←</b></button></div></div>
+
+    <div class="exam-top">
+
+      <div>
+        <div class="eyebrow">LIVE OPERATION / FIELD TEST</div>
+        <h1>مأموریت <em>ارزیابی</em></h1>
+      </div>
+
+      <div class="timer-box">
+        <small>زمان باقی‌مانده</small>
+        <strong id="timer">۰۱:۳۰:۰۰</strong>
+      </div>
+
     </div>
+
+    <div class="progress-shell">
+
+      <div class="progress-meta">
+        <span id="progressLabel">بخش ۱ از ۴۰</span>
+        <span id="progressPercent">۰٪ تکمیل</span>
+      </div>
+
+      <div class="progress-track">
+        <i id="progressBar"></i>
+      </div>
+
+    </div>
+
+    <div class="exam-layout">
+
+      <aside class="question-nav panel">
+
+        <div class="section-kicker">MISSION INDEX</div>
+
+        <div id="questionDots" class="question-dots"></div>
+
+        <div class="nav-legend">
+          <span><i class="dot-current"></i> جاری</span>
+          <span><i class="dot-done"></i> پاسخ‌داده</span>
+          <span><i class="dot-empty"></i> باقی‌مانده</span>
+        </div>
+
+        <div class="nav-warning">
+          ⚠ پاسخ‌ها پس از ثبت نهایی قابل تغییر نیستند.
+        </div>
+
+      </aside>
+
+      <div class="panel question-panel">
+
+        <div class="question-meta">
+
+          <span id="questionType" class="type-chip">
+            KNOWLEDGE CHECK
+          </span>
+
+          <span id="questionNumber">
+            QUESTION 01 / 40
+          </span>
+
+        </div>
+
+        <h2 id="questionText">در حال بارگذاری...</h2>
+
+        <div id="questionBody"></div>
+
+        <div class="question-actions">
+
+          <button class="btn btn-ghost" id="prevQuestion">
+            قبلی
+          </button>
+
+          <button class="btn btn-primary" id="nextQuestion">
+            سؤال بعدی
+            <b>←</b>
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
   </section>
 
-  <section id="waitingView" class="waiting-view hidden"><div class="radar"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-sweep"></div><div class="radar-center">FBI</div></div><div class="eyebrow">SUBMISSION RECEIVED / UNDER REVIEW</div><h1>پرونده شما <em>ثبت شد</em></h1><p>تمام پاسخ‌ها با موفقیت به مرکز فرماندهی ارسال شدند.<br>تا اعلام پایان عملیات، در خط امن باقی بمانید.</p><div class="waiting-status"><span class="live-dot"></span> در انتظار فرمان پایان عملیات <b>STANDBY</b></div><div class="loading-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></section>
 
-  <section id="resultView" class="hidden"><div class="page-heading"><div><div class="eyebrow">MISSION DEBRIEF / FINAL REPORT</div><h1>گزارش نهایی <em>عملیات</em></h1></div><span class="classified">DECLASSIFIED</span></div><div class="result-panel panel"><div class="result-seal">FBI<br><small>CYBER DIVISION</small></div><div><span class="micro-label">AGENT PERFORMANCE REPORT</span><h2 id="resultName">گزارش مأمور</h2><p class="muted">نتیجه ارزیابی پس از اعلام پایان مسابقه منتشر شده است.</p></div><div class="result-score"><strong id="resultScore">—</strong><span>امتیاز نهایی</span></div></div></section>
+  <!-- WAITING -->
+
+  <section id="waitingView" class="waiting-view hidden">
+
+    <div class="radar">
+
+      <div class="radar-ring r1"></div>
+      <div class="radar-ring r2"></div>
+      <div class="radar-ring r3"></div>
+      <div class="radar-sweep"></div>
+
+      <div class="radar-center">FBI</div>
+
+    </div>
+
+    <div class="eyebrow">
+      SUBMISSION RECEIVED / UNDER REVIEW
+    </div>
+
+    <h1>پرونده شما <em>ثبت شد</em></h1>
+
+    <p>
+      تمام پاسخ‌ها با موفقیت به مرکز فرماندهی ارسال شدند.
+      <br>
+      تا اعلام پایان عملیات، در خط امن باقی بمانید.
+    </p>
+
+    <div class="waiting-status">
+      <span class="live-dot"></span>
+      در انتظار فرمان پایان عملیات
+      <b>STANDBY</b>
+    </div>
+
+    <div class="loading-bars">
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+  </section>
+
+
+  <!-- RESULTS -->
+
+  <section id="resultView" class="hidden">
+
+    <div class="page-heading">
+
+      <div>
+        <div class="eyebrow">MISSION DEBRIEF / FINAL REPORT</div>
+        <h1>گزارش نهایی <em>عملیات</em></h1>
+      </div>
+
+      <span class="classified">DECLASSIFIED</span>
+
+    </div>
+
+    <div class="result-panel panel">
+
+      <div class="result-seal">
+        FBI
+        <br>
+        <small>CYBER DIVISION</small>
+      </div>
+
+      <div>
+
+        <span class="micro-label">AGENT PERFORMANCE REPORT</span>
+
+        <h2 id="resultName">گزارش مأمور</h2>
+
+        <p class="muted">
+          نتیجه ارزیابی پس از اعلام پایان مسابقه منتشر شده است.
+        </p>
+
+      </div>
+
+      <div class="result-score">
+        <strong id="resultScore">—</strong>
+        <span>امتیاز نهایی</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ADMIN PANEL -->
 
   <section id="adminView" class="hidden">
-    <div class="page-heading"><div><div class="eyebrow">COMMAND & CONTROL / LEVEL 5</div><h1>مرکز <em>فرماندهی</em></h1><p class="muted">مدیریت مأموران، کنترل عملیات و بررسی گزارش‌ها.</p></div><button class="btn btn-ghost btn-small" id="logoutAdmin">خروج امن ↗</button></div>
-    <div class="command-banner"><div><span class="live-dot"></span> COMMAND LINK ESTABLISHED <small>ارتباط فرماندهی برقرار است</small></div><span class="classified">ADMIN ACCESS</span></div>
-    <div class="admin-grid"><div class="panel control-panel"><div class="section-kicker">OPERATION CONTROL</div><h2>کنترل وضعیت مسابقه</h2><div class="control-status"><span>وضعیت فعلی</span><strong id="contestStatus">متوقف</strong></div><div class="control-actions"><button class="btn btn-primary" id="beginContest">▶ شروع مسابقه</button><button class="btn btn-danger" id="endContest">■ پایان مسابقه و انتشار نتایج</button></div><p class="hint">با پایان مسابقه، نتایج برای تمام مأموران قابل مشاهده می‌شود.</p></div>
-    <div class="panel add-agent"><div class="section-kicker">AGENT ENROLLMENT</div><h2>ثبت مأمور جدید</h2><form id="addStudentForm"><label>نام و نام خانوادگی</label><input id="newStudentName" placeholder="نام دانش‌آموز" required><label>کد اختصاصی ورود</label><div class="inline-input"><input id="newStudentCode" placeholder="مثلاً FBI-A83K2" required><button type="button" class="btn btn-ghost btn-small" id="generateCode">تولید کد</button></div><button class="btn btn-primary" type="submit">+ ثبت مأمور</button></form></div></div>
-    <div class="panel roster-panel"><div class="roster-head"><div><div class="section-kicker">AGENT ROSTER</div><h2>فهرست مأموران</h2></div><span id="agentCount" class="count-badge">۰ مأمور</span></div><div class="table-wrap"><table><thead><tr><th>مأمور</th><th>کد دسترسی</th><th>وضعیت</th><th>تحویل</th><th>امتیاز</th></tr></thead><tbody id="rosterBody"><tr><td colspan="5">برای مشاهده فهرست، اتصال سرور را تنظیم کنید.</td></tr></tbody></table></div></div>
+
+    <div class="page-heading">
+
+      <div>
+        <div class="eyebrow">COMMAND & CONTROL / LEVEL 5</div>
+
+        <h1>مرکز <em>فرماندهی</em></h1>
+
+        <p class="muted">
+          مدیریت مأموران، کنترل عملیات و بررسی گزارش‌ها.
+        </p>
+      </div>
+
+      <button class="btn btn-ghost btn-small" id="logoutAdmin">
+        خروج امن ↗
+      </button>
+
+    </div>
+
+    <div class="command-banner">
+
+      <div>
+        <span class="live-dot"></span>
+        COMMAND LINK ESTABLISHED
+        <small>ارتباط فرماندهی برقرار است</small>
+      </div>
+
+      <span class="classified">ADMIN ACCESS</span>
+
+    </div>
+
+    <div class="admin-grid">
+
+      <div class="panel control-panel">
+
+        <div class="section-kicker">OPERATION CONTROL</div>
+
+        <h2>کنترل وضعیت مسابقه</h2>
+
+        <div class="control-status">
+          <span>وضعیت فعلی</span>
+          <strong id="contestStatus">متوقف</strong>
+        </div>
+
+        <div class="control-actions">
+
+          <button class="btn btn-primary" id="beginContest">
+            ▶ شروع مسابقه
+          </button>
+
+          <button class="btn btn-danger" id="endContest">
+            ■ پایان مسابقه و انتشار نتایج
+          </button>
+
+        </div>
+
+        <p class="hint">
+          با پایان مسابقه، نتایج برای تمام مأموران قابل مشاهده می‌شود.
+        </p>
+
+      </div>
+
+
+      <div class="panel add-agent">
+
+        <div class="section-kicker">AGENT ENROLLMENT</div>
+
+        <h2>ثبت مأمور جدید</h2>
+
+        <form id="addStudentForm">
+
+          <label for="newStudentName">
+            نام و نام خانوادگی
+          </label>
+
+          <input
+            id="newStudentName"
+            placeholder="نام دانش‌آموز"
+            required
+          >
+
+          <label for="newStudentCode">
+            کد اختصاصی ورود
+          </label>
+
+          <div class="inline-input">
+
+            <input
+              id="newStudentCode"
+              placeholder="مثلاً FBI-A83K2"
+              required
+            >
+
+            <button
+              type="button"
+              class="btn btn-ghost btn-small"
+              id="generateCode"
+            >
+              تولید کد
+            </button>
+
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            + ثبت مأمور
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+
+    <div class="panel roster-panel">
+
+      <div class="roster-head">
+
+        <div>
+          <div class="section-kicker">AGENT ROSTER</div>
+          <h2>فهرست مأموران</h2>
+        </div>
+
+        <span id="agentCount" class="count-badge">
+          ۰ مأمور
+        </span>
+
+      </div>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>مأمور</th>
+              <th>کد دسترسی</th>
+              <th>وضعیت</th>
+              <th>تحویل</th>
+              <th>امتیاز</th>
+            </tr>
+          </thead>
+
+          <tbody id="rosterBody">
+            <tr>
+              <td colspan="5">
+                برای مشاهده فهرست، اتصال سرور را تنظیم کنید.
+              </td>
+            </tr>
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
   </section>
+
 </main>
-<footer class="footer"><div>FEDERAL BUREAU OF INVESTIGATION <span>·</span> CYBER OPERATIONS</div><div><span class="green-text">● SECURE SYSTEM</span><span>BUILD 2.4.1</span></div></footer>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <div>
+    FEDERAL BUREAU OF INVESTIGATION
+    <span>·</span>
+    CYBER OPERATIONS
+  </div>
+
+  <div>
+    <span class="green-text">● SECURE SYSTEM</span>
+    <span>BUILD 2.4.1</span>
+  </div>
+
+</footer>
+
+
+<!-- NOTIFICATION -->
+
 <div id="toast" class="toast"></div>
-<div id="adminModal" class="modal hidden"><div class="modal-card panel"><button id="closeAdminModal" class="modal-close">×</button><div class="panel-icon">⌘</div><h2>احراز هویت فرمانده</h2><p class="muted">رمز مدیریتی را وارد کنید.</p><form id="adminLoginForm"><label>رمز عبور فرمانده</label><input id="adminPassword" type="password" placeholder="رمز عبور" required><button class="btn btn-primary" type="submit">ورود امن</button></form></div></div>
-<script src="config.js"></script><script src="app.js"></script>
-</body></html>
+
+
+<!-- ADMIN LOGIN MODAL -->
+
+<div id="adminModal" class="modal hidden">
+
+  <div class="modal-card panel">
+
+    <button
+      id="closeAdminModal"
+      class="modal-close"
+      type="button"
+      aria-label="بستن"
+    >
+      ×
+    </button>
+
+    <div class="panel-icon">⌘</div>
+
+    <h2>احراز هویت فرمانده</h2>
+
+    <p class="muted">
+      رمز مدیریتی را وارد کنید.
+    </p>
+
+    <form id="adminLoginForm">
+
+      <label for="adminPassword">
+        رمز عبور فرمانده
+      </label>
+
+      <input
+        id="adminPassword"
+        type="password"
+        placeholder="رمز عبور"
+        required
+      >
+
+      <button class="btn btn-primary" type="submit">
+        ورود امن
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+
+<!-- JAVASCRIPT FILES -->
+
+<script src="config.js"></script>
+<script src="questions-public.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
