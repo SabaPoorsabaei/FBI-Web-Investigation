@@ -26,11 +26,15 @@ const demoQuestions = window.FBI_PUBLIC_QUESTION_BANK || [];
 
 function show(id) {
   views.forEach(view => {
-    const el = $("#" + view);
-    if (el) el.classList.toggle("hidden", view !== id);
+    const element = $("#" + view);
+    if (element) {
+      element.classList.toggle("hidden", view !== id);
+    }
   });
-  window.scrollTo({ top: 0, behavior: "instant" });
+
+  // عمداً صفحه را به بالا نمی‌فرستیم.
 }
+
 
 function toast(message) {
   const el = $("#toast");
