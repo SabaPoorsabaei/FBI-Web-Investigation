@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d17">
-
   <meta name="description" content="سامانه ارزیابی مهارت‌های توسعه وب - مرکز عملیات سایبری">
+
   <title>FBI | مرکز عملیات سایبری</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,9 +19,9 @@
 
 <body>
 
-<div class="scanlines"></div>
-<div class="ambient ambient-a"></div>
-<div class="ambient ambient-b"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="ambient ambient-a" aria-hidden="true"></div>
+<div class="ambient ambient-b" aria-hidden="true"></div>
 
 <header class="topbar">
 
@@ -152,7 +152,7 @@
         <span>یا</span>
       </div>
 
-      <button class="btn btn-ghost" id="adminAccess">
+      <button type="button" class="btn btn-ghost" id="adminAccess">
         ورود به مرکز فرماندهی
         <span>⌘</span>
       </button>
@@ -186,7 +186,7 @@
         </p>
       </div>
 
-      <button class="btn btn-ghost btn-small" id="logoutAgent">
+      <button type="button" class="btn btn-ghost btn-small" id="logoutAgent">
         خروج امن ↗
       </button>
 
@@ -265,7 +265,7 @@
 
         </div>
 
-        <button class="btn btn-primary" id="startMission" disabled>
+        <button type="button" class="btn btn-primary" id="startMission" disabled>
           <span>شروع مأموریت</span>
           <b>←</b>
         </button>
@@ -287,34 +287,28 @@
 
         <div class="check-row">
           <i>✓</i>
-
           <div>
             <b>احراز هویت</b>
             <small>هویت مأمور تأیید شده است</small>
           </div>
-
           <span class="ok">تأیید</span>
         </div>
 
         <div class="check-row">
           <i>✓</i>
-
           <div>
             <b>اتصال امن</b>
             <small>ارتباط با مرکز فرماندهی برقرار است</small>
           </div>
-
           <span class="ok">تأیید</span>
         </div>
 
         <div class="check-row">
           <i class="pending">!</i>
-
           <div>
             <b>مجوز شروع</b>
             <small>در انتظار دستور فرماندهی</small>
           </div>
-
           <span class="wait">انتظار</span>
         </div>
 
@@ -368,7 +362,11 @@
 
         <div class="section-kicker">MISSION INDEX</div>
 
-        <div id="questionDots" class="question-dots"></div>
+        <div
+          id="questionDots"
+          class="question-dots"
+          aria-label="فهرست سؤال‌های آزمون"
+        ></div>
 
         <div class="nav-legend">
           <span><i class="dot-current"></i> جاری</span>
@@ -382,7 +380,7 @@
 
       </aside>
 
-      <div class="panel question-panel">
+      <div class="panel question-panel" id="questionPanel">
 
         <div class="question-meta">
 
@@ -402,11 +400,19 @@
 
         <div class="question-actions">
 
-          <button class="btn btn-ghost" id="prevQuestion">
+          <button
+            type="button"
+            class="btn btn-ghost"
+            id="prevQuestion"
+          >
             قبلی
           </button>
 
-          <button class="btn btn-primary" id="nextQuestion">
+          <button
+            type="button"
+            class="btn btn-primary"
+            id="nextQuestion"
+          >
             سؤال بعدی
             <b>←</b>
           </button>
@@ -425,14 +431,11 @@
   <section id="waitingView" class="waiting-view hidden">
 
     <div class="radar">
-
       <div class="radar-ring r1"></div>
       <div class="radar-ring r2"></div>
       <div class="radar-ring r3"></div>
       <div class="radar-sweep"></div>
-
       <div class="radar-center">FBI</div>
-
     </div>
 
     <div class="eyebrow">
@@ -485,15 +488,11 @@
       </div>
 
       <div>
-
         <span class="micro-label">AGENT PERFORMANCE REPORT</span>
-
         <h2 id="resultName">گزارش مأمور</h2>
-
         <p class="muted">
           نتیجه ارزیابی پس از اعلام پایان مسابقه منتشر شده است.
         </p>
-
       </div>
 
       <div class="result-score">
@@ -514,15 +513,13 @@
 
       <div>
         <div class="eyebrow">COMMAND & CONTROL / LEVEL 5</div>
-
         <h1>مرکز <em>فرماندهی</em></h1>
-
         <p class="muted">
           مدیریت مأموران، کنترل عملیات و بررسی گزارش‌ها.
         </p>
       </div>
 
-      <button class="btn btn-ghost btn-small" id="logoutAdmin">
+      <button type="button" class="btn btn-ghost btn-small" id="logoutAdmin">
         خروج امن ↗
       </button>
 
@@ -545,7 +542,6 @@
       <div class="panel control-panel">
 
         <div class="section-kicker">OPERATION CONTROL</div>
-
         <h2>کنترل وضعیت مسابقه</h2>
 
         <div class="control-status">
@@ -555,11 +551,11 @@
 
         <div class="control-actions">
 
-          <button class="btn btn-primary" id="beginContest">
+          <button type="button" class="btn btn-primary" id="beginContest">
             ▶ شروع مسابقه
           </button>
 
-          <button class="btn btn-danger" id="endContest">
+          <button type="button" class="btn btn-danger" id="endContest">
             ■ پایان مسابقه و انتشار نتایج
           </button>
 
@@ -571,18 +567,14 @@
 
       </div>
 
-
       <div class="panel add-agent">
 
         <div class="section-kicker">AGENT ENROLLMENT</div>
-
         <h2>ثبت مأمور جدید</h2>
 
         <form id="addStudentForm">
 
-          <label for="newStudentName">
-            نام و نام خانوادگی
-          </label>
+          <label for="newStudentName">نام و نام خانوادگی</label>
 
           <input
             id="newStudentName"
@@ -590,9 +582,7 @@
             required
           >
 
-          <label for="newStudentCode">
-            کد اختصاصی ورود
-          </label>
+          <label for="newStudentCode">کد اختصاصی ورود</label>
 
           <div class="inline-input">
 
@@ -621,7 +611,6 @@
       </div>
 
     </div>
-
 
     <div class="panel roster-panel">
 
@@ -691,7 +680,7 @@
 
 <!-- NOTIFICATION -->
 
-<div id="toast" class="toast"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 
 <!-- ADMIN LOGIN MODAL -->
@@ -713,15 +702,11 @@
 
     <h2>احراز هویت فرمانده</h2>
 
-    <p class="muted">
-      رمز مدیریتی را وارد کنید.
-    </p>
+    <p class="muted">رمز مدیریتی را وارد کنید.</p>
 
     <form id="adminLoginForm">
 
-      <label for="adminPassword">
-        رمز عبور فرمانده
-      </label>
+      <label for="adminPassword">رمز عبور فرمانده</label>
 
       <input
         id="adminPassword"
@@ -741,7 +726,7 @@
 </div>
 
 
-<!-- JAVASCRIPT FILES -->
+<!-- JAVASCRIPT -->
 
 <script src="config.js"></script>
 <script src="questions-public.js"></script>
