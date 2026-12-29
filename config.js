@@ -4,5 +4,5 @@
 */
 window.FBI_CONFIG = {
   API_URL: "https://script.google.com/macros/s/AKfycbxcCuT0r9T73kKyjL0hSYb0CysUFpFztAsvKPcZ82a8e72V0YP5iDA9WaVbs3RcMkeOwA/exec",
-  DEMO_MODE: true
+ DEMO_MODE: false
 };
